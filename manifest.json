@@ -1,0 +1,16 @@
+{
+    "short_name": "Myra's Laundry Shop",
+    "name": "Myra's Laundry Shop",
+    "icons": [
+        {
+            "src": "logo.webp",
+            "sizes": "1080x1080",
+            "type": "image/webp",
+            "purpose": "any"
+        }
+    ],
+    "start_url": "/",
+    "background_color": "#0f3f57",
+    "theme_color": "#0f3f57",
+    "display": "standalone"
+}
